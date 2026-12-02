@@ -1,4 +1,17 @@
 -- Configuring done (0.1s)
--- Generating done (0.1s)
+-- Generating done (0.0s)
 -- Build files have been written to: /Users/johnh/GitHub/AnnaAutoparts/build-runs
+[  2%] Building CXX object CMakeFiles/autoparts.dir/src/Model.cpp.o
+[  8%] Building CXX object CMakeFiles/autoparts.dir/src/main.cpp.o
+[  8%] Building CXX object CMakeFiles/autoparts.dir/src/Mcmc.cpp.o
+[ 13%] Building CXX object CMakeFiles/autoparts.dir/src/ParameterBaseFrequencies.cpp.o
+[ 18%] Building CXX object CMakeFiles/autoparts.dir/src/Restaurant.cpp.o
+[ 18%] Building CXX object CMakeFiles/autoparts.dir/src/StateSets.cpp.o
+[ 18%] Building CXX object CMakeFiles/autoparts.dir/src/ParameterGammaShape.cpp.o
+[ 21%] Building CXX object CMakeFiles/autoparts.dir/src/ParameterTree.cpp.o
+[ 32%] Building CXX object CMakeFiles/autoparts.dir/src/ParameterExchangabilityRates.cpp.o
+[ 32%] Building CXX object CMakeFiles/autoparts.dir/src/RandomVariable.cpp.o
+[ 32%] Building CXX object CMakeFiles/autoparts.dir/src/UserSettings.cpp.o
+[ 32%] Building CXX object CMakeFiles/autoparts.dir/src/ParameterTreeLength.cpp.o
+[ 35%] Linking CXX executable autoparts
 [100%] Built target autoparts
