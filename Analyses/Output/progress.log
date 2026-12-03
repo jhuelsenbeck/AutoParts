@@ -179,3 +179,197 @@
 2026-11-17 01:44:12  start  simulation/hyper_1.2_2
 2026-11-17 01:49:27  done   simulation/hyper_5.8_2  (24h28m50s)
 2026-11-17 01:49:27  start  simulation/hyper_1.2_1
+2026-11-17 11:56:44  start  empirical/skinks_long/skinks_10.8_2
+2026-11-17 11:56:44  start  empirical/skinks_long/skinks_10.0_2
+2026-11-17 11:56:44  start  empirical/skinks_long/skinks_10.8_1
+2026-11-17 11:56:44  start  empirical/skinks_long/skinks_10.0_1
+2026-11-18 03:50:57  done   empirical/skinks_long/skinks_10.0_2  (15h54m13s)
+2026-11-18 03:50:57  start  empirical/skinks_long/skinks_8.0_2
+2026-11-18 03:52:56  done   empirical/skinks_long/skinks_10.0_1  (15h56m12s)
+2026-11-18 03:52:56  start  empirical/skinks_long/skinks_8.0_1
+2026-11-18 04:18:27  done   empirical/skinks_long/skinks_10.8_2  (16h21m43s)
+2026-11-18 04:18:27  start  empirical/skinks_long/skinks_hyper_10.8_2
+2026-11-18 04:19:41  done   empirical/skinks_long/skinks_10.8_1  (16h22m57s)
+2026-11-18 04:19:41  start  empirical/skinks_long/skinks_hyper_10.8_1
+2026-11-18 18:35:27  done   empirical/skinks_long/skinks_8.0_1  (14h42m31s)
+2026-11-18 18:35:27  start  empirical/skinks_long/skinks_hyper_10.0_2
+2026-11-18 18:40:05  done   empirical/skinks_long/skinks_8.0_2  (14h49m08s)
+2026-11-18 18:40:05  start  empirical/skinks_long/skinks_hyper_10.0_1
+2026-11-18 20:25:08  done   empirical/skinks_long/skinks_hyper_10.8_2  (16h06m41s)
+2026-11-18 20:25:08  start  empirical/skinks_long/skinks_hyper_8.0_2
+2026-11-18 20:30:58  done   empirical/skinks_long/skinks_hyper_10.8_1  (16h11m17s)
+2026-11-18 20:30:58  start  empirical/skinks_long/skinks_hyper_8.0_1
+2026-11-19 09:34:00  done   empirical/skinks_long/skinks_hyper_10.0_2  (14h58m33s)
+2026-11-19 09:34:00  start  empirical/skinks_long/skinks_6.0_2
+2026-11-19 09:35:59  done   empirical/skinks_long/skinks_hyper_10.0_1  (14h55m54s)
+2026-11-19 09:35:59  start  empirical/skinks_long/skinks_6.0_1
+2026-11-19 11:01:52  done   empirical/skinks_long/skinks_hyper_8.0_2  (14h36m44s)
+2026-11-19 11:01:52  start  empirical/skinks_long/skinks_4.0_2
+2026-11-19 11:02:45  done   empirical/skinks_long/skinks_hyper_8.0_1  (14h31m47s)
+2026-11-19 11:02:45  start  empirical/skinks_long/skinks_4.0_1
+2026-11-19 15:23:46  start  empirical/skinks_long/skinks_4.0_1
+2026-11-19 15:23:46  start  empirical/skinks_long/skinks_6.0_1
+2026-11-19 15:23:46  start  empirical/skinks_long/skinks_6.0_2
+2026-11-19 15:23:46  start  empirical/skinks_long/skinks_4.0_2
+2026-11-19 16:05:54  start  empirical/skinks_long/skinks_6.0_1
+2026-11-19 16:05:54  start  empirical/skinks_long/skinks_6.0_2
+2026-11-19 16:05:54  start  empirical/skinks_long/skinks_4.0_2
+2026-11-19 16:05:54  start  empirical/skinks_long/skinks_4.0_1
+2026-11-19 16:20:48  start  empirical/skinks_long/skinks_4.0_1
+2026-11-19 16:20:48  start  empirical/skinks_long/skinks_4.0_2
+2026-11-19 16:20:48  start  empirical/skinks_long/skinks_6.0_2
+2026-11-19 16:20:48  start  empirical/skinks_long/skinks_6.0_1
+2026-11-20 06:51:17  done   empirical/skinks_long/skinks_4.0_1  (14h30m29s)
+2026-11-20 06:51:17  start  empirical/skinks_long/skinks_2.0_2
+2026-11-20 06:57:11  done   empirical/skinks_long/skinks_4.0_2  (14h36m23s)
+2026-11-20 06:57:11  start  empirical/skinks_long/skinks_2.0_1
+2026-11-20 07:06:17  done   empirical/skinks_long/skinks_6.0_1  (14h45m29s)
+2026-11-20 07:06:17  start  empirical/skinks_long/skinks_1.2_2
+2026-11-20 07:08:08  done   empirical/skinks_long/skinks_6.0_2  (14h47m20s)
+2026-11-20 07:08:08  start  empirical/skinks_long/skinks_1.2_1
+2026-11-20 23:07:24  done   empirical/skinks_long/skinks_2.0_2  (16h16m07s)
+2026-11-20 23:07:24  start  empirical/skinks_long/skinks_hyper_6.0_2
+2026-11-20 23:11:33  done   empirical/skinks_long/skinks_1.2_2  (16h05m16s)
+2026-11-20 23:11:33  start  empirical/skinks_long/skinks_hyper_6.0_1
+2026-11-20 23:12:02  done   empirical/skinks_long/skinks_2.0_1  (16h14m51s)
+2026-11-20 23:12:02  start  empirical/skinks_long/skinks_hyper_4.0_2
+2026-11-20 23:16:10  done   empirical/skinks_long/skinks_1.2_1  (16h08m02s)
+2026-11-20 23:16:10  start  empirical/skinks_long/skinks_hyper_4.0_1
+2026-11-21 12:26:26  done   empirical/skinks_long/skinks_hyper_4.0_2  (13h14m24s)
+2026-11-21 12:26:26  start  empirical/skinks_long/skinks_hyper_2.0_2
+2026-11-21 12:30:13  done   empirical/skinks_long/skinks_hyper_4.0_1  (13h14m03s)
+2026-11-21 12:30:13  start  empirical/skinks_long/skinks_hyper_2.0_1
+2026-11-21 12:32:56  done   empirical/skinks_long/skinks_hyper_6.0_2  (13h25m32s)
+2026-11-21 12:32:56  start  empirical/skinks_long/skinks_hyper_1.2_2
+2026-11-21 13:11:29  done   empirical/skinks_long/skinks_hyper_6.0_1  (13h59m56s)
+2026-11-21 13:11:29  start  empirical/skinks_long/skinks_hyper_1.2_1
+2026-11-22 01:39:48  done   empirical/skinks_long/skinks_hyper_2.0_2  (13h13m22s)
+2026-11-22 01:40:33  done   empirical/skinks_long/skinks_hyper_2.0_1  (13h10m20s)
+2026-11-22 01:50:28  done   empirical/skinks_long/skinks_hyper_1.2_2  (13h17m32s)
+2026-11-22 02:14:09  done   empirical/skinks_long/skinks_hyper_1.2_1  (13h02m40s)
+2026-11-22 06:22:57  start  empirical/cynmix_long/cynmix_10.0_1
+2026-11-22 06:22:57  start  empirical/cynmix_long/cynmix_10.8_1
+2026-11-22 06:22:57  start  empirical/cynmix_long/cynmix_10.8_2
+2026-11-22 06:22:57  start  empirical/cynmix_long/cynmix_10.0_2
+2026-11-22 13:39:22  done   empirical/cynmix_long/cynmix_10.0_1  (7h16m25s)
+2026-11-22 13:39:22  start  empirical/cynmix_long/cynmix_8.0_2
+2026-11-22 13:41:45  done   empirical/cynmix_long/cynmix_10.0_2  (7h18m48s)
+2026-11-22 13:41:45  start  empirical/cynmix_long/cynmix_8.0_1
+2026-11-22 13:50:38  done   empirical/cynmix_long/cynmix_10.8_1  (7h27m41s)
+2026-11-22 13:50:38  start  empirical/cynmix_long/cynmix_hyper_10.8_2
+2026-11-22 13:51:08  done   empirical/cynmix_long/cynmix_10.8_2  (7h28m11s)
+2026-11-22 13:51:09  start  empirical/cynmix_long/cynmix_hyper_10.8_1
+2026-11-22 19:39:25  done   empirical/cynmix_long/cynmix_8.0_2  (6h00m03s)
+2026-11-22 19:39:25  start  empirical/cynmix_long/cynmix_hyper_10.0_2
+2026-11-22 19:41:23  done   empirical/cynmix_long/cynmix_8.0_1  (5h59m38s)
+2026-11-22 19:41:23  start  empirical/cynmix_long/cynmix_hyper_10.0_1
+2026-11-22 20:16:59  done   empirical/cynmix_long/cynmix_hyper_10.8_2  (6h26m21s)
+2026-11-22 20:16:59  start  empirical/cynmix_long/cynmix_hyper_8.0_2
+2026-11-22 20:18:38  done   empirical/cynmix_long/cynmix_hyper_10.8_1  (6h27m29s)
+2026-11-22 20:18:38  start  empirical/cynmix_long/cynmix_hyper_8.0_1
+2026-11-22 20:58:41  FAILED empirical/cynmix_long/cynmix_hyper_10.0_1  (exit status 139; see /Users/johnh/GitHub/AnnaAutoparts/Analyses/Output/empirical/cynmix_long/cynmix_hyper_10.0_1.log)
+2026-11-22 20:58:41  start  empirical/cynmix_long/cynmix_6.0_2
+2026-11-23 01:44:13  done   empirical/cynmix_long/cynmix_hyper_10.0_2  (6h04m48s)
+2026-11-23 01:44:13  start  empirical/cynmix_long/cynmix_6.0_1
+2026-11-23 02:05:15  done   empirical/cynmix_long/cynmix_hyper_8.0_2  (5h48m16s)
+2026-11-23 02:05:15  start  empirical/cynmix_long/cynmix_4.0_2
+2026-11-23 02:06:56  done   empirical/cynmix_long/cynmix_hyper_8.0_1  (5h48m18s)
+2026-11-23 02:06:56  start  empirical/cynmix_long/cynmix_4.0_1
+2026-11-23 02:31:42  done   empirical/cynmix_long/cynmix_6.0_2  (5h33m01s)
+2026-11-23 02:31:42  start  empirical/cynmix_long/cynmix_2.0_2
+2026-11-23 07:07:22  done   empirical/cynmix_long/cynmix_6.0_1  (5h23m09s)
+2026-11-23 07:07:22  start  empirical/cynmix_long/cynmix_2.0_1
+2026-11-23 07:17:56  done   empirical/cynmix_long/cynmix_4.0_2  (5h12m41s)
+2026-11-23 07:17:56  start  empirical/cynmix_long/cynmix_1.2_2
+2026-11-23 07:19:20  done   empirical/cynmix_long/cynmix_4.0_1  (5h12m24s)
+2026-11-23 07:19:20  start  empirical/cynmix_long/cynmix_1.2_1
+2026-11-23 07:35:49  done   empirical/cynmix_long/cynmix_2.0_2  (5h04m07s)
+2026-11-23 07:35:49  start  empirical/cynmix_long/cynmix_hyper_6.0_2
+2026-11-23 13:25:09  done   empirical/cynmix_long/cynmix_2.0_1  (6h17m47s)
+2026-11-23 13:25:09  start  empirical/cynmix_long/cynmix_hyper_6.0_1
+2026-11-23 13:31:23  done   empirical/cynmix_long/cynmix_1.2_2  (6h13m27s)
+2026-11-23 13:31:23  start  empirical/cynmix_long/cynmix_hyper_4.0_2
+2026-11-23 13:33:25  done   empirical/cynmix_long/cynmix_1.2_1  (6h14m05s)
+2026-11-23 13:33:25  start  empirical/cynmix_long/cynmix_hyper_4.0_1
+2026-11-23 14:21:44  done   empirical/cynmix_long/cynmix_hyper_6.0_2  (6h45m55s)
+2026-11-23 14:21:44  start  empirical/cynmix_long/cynmix_hyper_2.0_2
+2026-11-23 21:18:20  done   empirical/cynmix_long/cynmix_hyper_4.0_2  (7h46m57s)
+2026-11-23 21:18:20  start  empirical/cynmix_long/cynmix_hyper_2.0_1
+2026-11-23 21:20:45  done   empirical/cynmix_long/cynmix_hyper_6.0_1  (7h55m36s)
+2026-11-23 21:20:45  start  empirical/cynmix_long/cynmix_hyper_1.2_2
+2026-11-23 21:20:55  done   empirical/cynmix_long/cynmix_hyper_4.0_1  (7h47m30s)
+2026-11-23 21:20:55  start  empirical/cynmix_long/cynmix_hyper_1.2_1
+2026-11-23 22:08:11  done   empirical/cynmix_long/cynmix_hyper_2.0_2  (7h46m27s)
+2026-11-23 23:10:48  start  empirical/cynmix_long/cynmix_hyper_10.0_1
+2026-11-24 02:47:33  done   empirical/cynmix_long/cynmix_hyper_2.0_1  (5h29m13s)
+2026-11-24 02:57:08  done   empirical/cynmix_long/cynmix_hyper_1.2_2  (5h36m23s)
+2026-11-24 02:59:35  done   empirical/cynmix_long/cynmix_hyper_1.2_1  (5h38m40s)
+2026-11-24 04:14:57  done   empirical/cynmix_long/cynmix_hyper_10.0_1  (5h04m09s)
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_1
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_2
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_1
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_2
+2026-11-24 21:15:47  done   empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_1  (8h08m39s)
+2026-11-24 21:15:47  start  empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_1
+2026-11-24 21:17:37  done   empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_2  (8h10m29s)
+2026-11-24 21:17:37  start  empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_2
+2026-11-24 21:27:18  done   empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_1  (8h20m10s)
+2026-11-24 21:27:18  start  empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_1
+2026-11-24 21:27:19  done   empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_2  (8h20m11s)
+2026-11-24 21:27:19  start  empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_2
+2026-11-25 03:12:09  done   empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_1  (5h56m22s)
+2026-11-25 03:12:09  start  empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_1
+2026-11-25 03:14:41  done   empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_2  (5h57m04s)
+2026-11-25 03:14:41  start  empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_2
+2026-11-25 03:30:01  done   empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_2  (6h02m42s)
+2026-11-25 03:30:01  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_1
+2026-11-25 03:30:48  done   empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_1  (6h03m30s)
+2026-11-25 03:30:48  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_2
+2026-11-25 09:09:25  done   empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_1  (5h57m16s)
+2026-11-25 09:09:25  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_1
+2026-11-25 09:12:34  done   empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_2  (5h57m53s)
+2026-11-25 09:12:34  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_2
+2026-11-25 09:32:13  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_2  (6h01m25s)
+2026-11-25 09:32:13  start  empirical/skinks_hyper_shape1/skinks_hyper_1.2_1
+2026-11-25 09:33:40  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_1  (6h03m39s)
+2026-11-25 09:33:40  start  empirical/skinks_hyper_shape1/skinks_hyper_1.2_2
+2026-11-25 15:17:09  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_1  (6h07m44s)
+2026-11-25 15:17:09  start  empirical/skinks_hyper_shape1/skinks_hyper_2.0_1
+2026-11-25 15:21:11  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_2  (6h08m37s)
+2026-11-25 15:21:11  start  empirical/skinks_hyper_shape1/skinks_hyper_2.0_2
+2026-11-25 22:44:48  done   empirical/skinks_hyper_shape1/skinks_hyper_1.2_1  (13h12m35s)
+2026-11-25 22:44:48  start  empirical/skinks_hyper_shape1/skinks_hyper_4.0_1
+2026-11-25 22:47:05  done   empirical/skinks_hyper_shape1/skinks_hyper_1.2_2  (13h13m25s)
+2026-11-25 22:47:05  start  empirical/skinks_hyper_shape1/skinks_hyper_4.0_2
+2026-11-26 04:31:37  done   empirical/skinks_hyper_shape1/skinks_hyper_2.0_1  (13h14m28s)
+2026-11-26 04:31:37  start  empirical/skinks_hyper_shape1/skinks_hyper_6.0_1
+2026-11-26 04:37:31  done   empirical/skinks_hyper_shape1/skinks_hyper_2.0_2  (13h16m20s)
+2026-11-26 04:37:31  start  empirical/skinks_hyper_shape1/skinks_hyper_6.0_2
+2026-11-26 13:26:03  done   empirical/skinks_hyper_shape1/skinks_hyper_4.0_1  (14h41m15s)
+2026-11-26 13:26:03  start  empirical/skinks_hyper_shape1/skinks_hyper_8.0_1
+2026-11-26 13:28:33  done   empirical/skinks_hyper_shape1/skinks_hyper_4.0_2  (14h41m28s)
+2026-11-26 13:28:33  start  empirical/skinks_hyper_shape1/skinks_hyper_8.0_2
+2026-11-26 21:59:33  done   empirical/skinks_hyper_shape1/skinks_hyper_6.0_1  (17h27m56s)
+2026-11-26 21:59:33  start  empirical/skinks_hyper_shape1/skinks_hyper_10.0_1
+2026-11-26 22:03:47  done   empirical/skinks_hyper_shape1/skinks_hyper_6.0_2  (17h26m16s)
+2026-11-26 22:03:47  start  empirical/skinks_hyper_shape1/skinks_hyper_10.0_2
+2026-11-27 07:26:29  done   empirical/skinks_hyper_shape1/skinks_hyper_8.0_1  (18h00m26s)
+2026-11-27 07:26:29  start  empirical/skinks_hyper_shape1/skinks_hyper_10.8_1
+2026-11-27 08:06:00  done   empirical/skinks_hyper_shape1/skinks_hyper_8.0_2  (18h37m27s)
+2026-11-27 08:06:00  start  empirical/skinks_hyper_shape1/skinks_hyper_10.8_2
+2026-11-27 14:49:23  done   empirical/skinks_hyper_shape1/skinks_hyper_10.0_1  (16h49m50s)
+2026-11-27 14:49:23  start  simulation_hyper_shape1/hyper_1.2_1
+2026-11-27 15:16:59  done   empirical/skinks_hyper_shape1/skinks_hyper_10.0_2  (17h13m12s)
+2026-11-27 15:16:59  start  simulation_hyper_shape1/hyper_1.2_2
+2026-11-27 23:18:41  done   empirical/skinks_hyper_shape1/skinks_hyper_10.8_1  (15h52m12s)
+2026-11-27 23:18:41  start  simulation_hyper_shape1/hyper_3.0_1
+2026-11-27 23:41:36  done   empirical/skinks_hyper_shape1/skinks_hyper_10.8_2  (15h35m36s)
+2026-11-27 23:41:36  start  simulation_hyper_shape1/hyper_3.0_2
+2026-11-28 08:20:53  done   simulation_hyper_shape1/hyper_1.2_1  (17h31m30s)
+2026-11-28 08:20:53  start  simulation_hyper_shape1/hyper_5.8_1
+2026-11-28 09:10:34  done   simulation_hyper_shape1/hyper_1.2_2  (17h53m35s)
+2026-11-28 09:10:34  start  simulation_hyper_shape1/hyper_5.8_2
+2026-11-28 22:36:32  done   simulation_hyper_shape1/hyper_3.0_1  (23h17m51s)
+2026-11-28 23:20:25  done   simulation_hyper_shape1/hyper_3.0_2  (23h38m49s)
+2026-11-29 05:57:11  done   simulation_hyper_shape1/hyper_5.8_1  (21h36m18s)
+2026-11-29 06:51:46  done   simulation_hyper_shape1/hyper_5.8_2  (21h41m12s)

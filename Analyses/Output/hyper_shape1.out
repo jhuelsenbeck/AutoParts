@@ -1,0 +1,73 @@
+Building autoparts in /Users/johnh/GitHub/AnnaAutoparts/build-runs ...
+34 runs to do (0 of the 34 selected are done), 4 at a time, 4 threads each, in list order
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_1
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_2
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_1
+2026-11-24 13:07:08  start  empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_2
+2026-11-24 21:15:47  done   empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_1  (8h08m39s)
+2026-11-24 21:15:47  start  empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_1
+2026-11-24 21:17:37  done   empirical/cynmix_hyper_shape1/cynmix_hyper_1.2_2  (8h10m29s)
+2026-11-24 21:17:37  start  empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_2
+2026-11-24 21:27:18  done   empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_1  (8h20m10s)
+2026-11-24 21:27:18  start  empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_1
+2026-11-24 21:27:19  done   empirical/cynmix_hyper_shape1/cynmix_hyper_2.0_2  (8h20m11s)
+2026-11-24 21:27:19  start  empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_2
+2026-11-25 03:12:09  done   empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_1  (5h56m22s)
+2026-11-25 03:12:09  start  empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_1
+2026-11-25 03:14:41  done   empirical/cynmix_hyper_shape1/cynmix_hyper_4.0_2  (5h57m04s)
+2026-11-25 03:14:41  start  empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_2
+2026-11-25 03:30:01  done   empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_2  (6h02m42s)
+2026-11-25 03:30:01  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_1
+2026-11-25 03:30:48  done   empirical/cynmix_hyper_shape1/cynmix_hyper_6.0_1  (6h03m30s)
+2026-11-25 03:30:48  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_2
+2026-11-25 09:09:25  done   empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_1  (5h57m16s)
+2026-11-25 09:09:25  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_1
+2026-11-25 09:12:34  done   empirical/cynmix_hyper_shape1/cynmix_hyper_8.0_2  (5h57m53s)
+2026-11-25 09:12:34  start  empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_2
+2026-11-25 09:32:13  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_2  (6h01m25s)
+2026-11-25 09:32:13  start  empirical/skinks_hyper_shape1/skinks_hyper_1.2_1
+2026-11-25 09:33:40  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.0_1  (6h03m39s)
+2026-11-25 09:33:40  start  empirical/skinks_hyper_shape1/skinks_hyper_1.2_2
+2026-11-25 15:17:09  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_1  (6h07m44s)
+2026-11-25 15:17:09  start  empirical/skinks_hyper_shape1/skinks_hyper_2.0_1
+2026-11-25 15:21:11  done   empirical/cynmix_hyper_shape1/cynmix_hyper_10.8_2  (6h08m37s)
+2026-11-25 15:21:11  start  empirical/skinks_hyper_shape1/skinks_hyper_2.0_2
+2026-11-25 22:44:48  done   empirical/skinks_hyper_shape1/skinks_hyper_1.2_1  (13h12m35s)
+2026-11-25 22:44:48  start  empirical/skinks_hyper_shape1/skinks_hyper_4.0_1
+2026-11-25 22:47:05  done   empirical/skinks_hyper_shape1/skinks_hyper_1.2_2  (13h13m25s)
+2026-11-25 22:47:05  start  empirical/skinks_hyper_shape1/skinks_hyper_4.0_2
+2026-11-26 04:31:37  done   empirical/skinks_hyper_shape1/skinks_hyper_2.0_1  (13h14m28s)
+2026-11-26 04:31:37  start  empirical/skinks_hyper_shape1/skinks_hyper_6.0_1
+2026-11-26 04:37:31  done   empirical/skinks_hyper_shape1/skinks_hyper_2.0_2  (13h16m20s)
+2026-11-26 04:37:31  start  empirical/skinks_hyper_shape1/skinks_hyper_6.0_2
+2026-11-26 13:26:03  done   empirical/skinks_hyper_shape1/skinks_hyper_4.0_1  (14h41m15s)
+2026-11-26 13:26:03  start  empirical/skinks_hyper_shape1/skinks_hyper_8.0_1
+2026-11-26 13:28:33  done   empirical/skinks_hyper_shape1/skinks_hyper_4.0_2  (14h41m28s)
+2026-11-26 13:28:33  start  empirical/skinks_hyper_shape1/skinks_hyper_8.0_2
+2026-11-26 21:59:33  done   empirical/skinks_hyper_shape1/skinks_hyper_6.0_1  (17h27m56s)
+2026-11-26 21:59:33  start  empirical/skinks_hyper_shape1/skinks_hyper_10.0_1
+2026-11-26 22:03:47  done   empirical/skinks_hyper_shape1/skinks_hyper_6.0_2  (17h26m16s)
+2026-11-26 22:03:47  start  empirical/skinks_hyper_shape1/skinks_hyper_10.0_2
+2026-11-27 07:26:29  done   empirical/skinks_hyper_shape1/skinks_hyper_8.0_1  (18h00m26s)
+2026-11-27 07:26:29  start  empirical/skinks_hyper_shape1/skinks_hyper_10.8_1
+2026-11-27 08:06:00  done   empirical/skinks_hyper_shape1/skinks_hyper_8.0_2  (18h37m27s)
+2026-11-27 08:06:00  start  empirical/skinks_hyper_shape1/skinks_hyper_10.8_2
+2026-11-27 14:49:23  done   empirical/skinks_hyper_shape1/skinks_hyper_10.0_1  (16h49m50s)
+2026-11-27 14:49:23  start  simulation_hyper_shape1/hyper_1.2_1
+2026-11-27 15:16:59  done   empirical/skinks_hyper_shape1/skinks_hyper_10.0_2  (17h13m12s)
+2026-11-27 15:16:59  start  simulation_hyper_shape1/hyper_1.2_2
+2026-11-27 23:18:41  done   empirical/skinks_hyper_shape1/skinks_hyper_10.8_1  (15h52m12s)
+2026-11-27 23:18:41  start  simulation_hyper_shape1/hyper_3.0_1
+2026-11-27 23:41:36  done   empirical/skinks_hyper_shape1/skinks_hyper_10.8_2  (15h35m36s)
+2026-11-27 23:41:36  start  simulation_hyper_shape1/hyper_3.0_2
+2026-11-28 08:20:53  done   simulation_hyper_shape1/hyper_1.2_1  (17h31m30s)
+2026-11-28 08:20:53  start  simulation_hyper_shape1/hyper_5.8_1
+2026-11-28 09:10:34  done   simulation_hyper_shape1/hyper_1.2_2  (17h53m35s)
+2026-11-28 09:10:34  start  simulation_hyper_shape1/hyper_5.8_2
+2026-11-28 22:36:32  done   simulation_hyper_shape1/hyper_3.0_1  (23h17m51s)
+2026-11-28 23:20:25  done   simulation_hyper_shape1/hyper_3.0_2  (23h38m49s)
+2026-11-29 05:57:11  done   simulation_hyper_shape1/hyper_5.8_1  (21h36m18s)
+2026-11-29 06:51:46  done   simulation_hyper_shape1/hyper_5.8_2  (21h41m12s)
+34 runs selected: 0 were already done, 34 run now, 0 failed or stopped
+./run_hyper_shape1.sh: line 18: unexpected EOF while looking for matching `''
+./run_hyper_shape1.sh: line 38: syntax error: unexpected end of file
